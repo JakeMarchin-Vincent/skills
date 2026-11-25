@@ -1,0 +1,17 @@
+{
+  "name": "jakemvy-design",
+  "description": "UI direction, polish and motion.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jake Marchin-Vincent",
+    "url": "https://github.com/JakeMarchin-Vincent"
+  },
+  "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-design",
+  "license": "MIT",
+  "repository": "https://github.com/JakeMarchin-Vincent/skills",
+  "keywords": [
+    "jakemvy",
+    "emvy",
+    "design"
+  ]
+}

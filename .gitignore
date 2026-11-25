@@ -1,3 +1,8 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+
+# Private-name list for the private-string gate (never commit)
+config/private-strings.txt
+.env
+.env.*

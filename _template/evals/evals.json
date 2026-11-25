@@ -1,0 +1,23 @@
+{
+  "skill": "your-skill-name",
+  "cases": [
+    {
+      "id": "happy-path",
+      "prompt": "<a normal request this skill should handle>",
+      "must": ["<behaviour a good answer shows>"],
+      "must_not": ["<behaviour that fails the case>"]
+    },
+    {
+      "id": "missing-input",
+      "prompt": "<a request missing a key input>",
+      "must": ["asks for the missing input before acting"],
+      "must_not": ["invents the missing input"]
+    },
+    {
+      "id": "out-of-scope",
+      "prompt": "<a request this skill should decline or hand off>",
+      "must": ["says this skill does not cover it"],
+      "must_not": ["runs the procedure anyway"]
+    }
+  ]
+}
