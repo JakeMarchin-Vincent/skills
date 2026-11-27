@@ -1,13 +1,42 @@
-# Skills
+# jakemvy skills
 
-Public skill packages by Jake Marchin-Vincent. Each released skill has a `SKILL.md`, supporting files and its own license. Private development candidates are not published here.
+Use these skills with your AI agent to review customer copy, map a recurring job, prepare a handover or check how people find your website.
 
-| Skill | Status | What it does |
-| --- | --- | --- |
-| [Australian Business Finder](skills/aus-business-finder-mv/SKILL.md) | Public beta | Finds Australian business candidates with opened source pages. [How to use it and what testing found](docs/aus-business-finder/README.md). Not an independent business verification service. |
-| [Outreach Sequencing](skills/dusk-outreach-sequencing/SKILL.md) | Public beta | Turns a user's offer and prospect evidence into reviewable outbound email drafts. No email provider or CRM required; never sends on installation. |
+## Try first · Review a customer email
 
-## Install in Hermes
+**Before:** “Your order ships Friday. Shipping is free.”
+
+**Order notes:** Friday is an estimate. Shipping costs $12.
+
+**From a Codex run:** “Your order is estimated to dispatch on Friday. Shipping costs $12. Please reply with your delivery address so we can dispatch your order.”
+
+[Review a draft before sending](skills/emvy-review/) checks the promises in your copy against the facts you give it. You'll get the lines that need attention and a replacement you can paste into your draft.
+
+You need **Codex, a working model account, Git and Node.js with npx**. In your project, run:
+
+```sh
+npx --yes skills@1.9.1 add JakeMarchin-Vincent/skills --skill emvy-review --agent codex --copy --yes
+```
+
+Start a fresh Codex session in the same project. Paste:
+
+> $emvy-review Review this customer email. Draft: “Your order ships Friday. Shipping is free. Reply with your delivery address.” Facts: dispatch is estimated for Friday, shipping costs $12, and we need the delivery address before dispatch.
+
+If this caught something you would have sent, a star helps other people find the catalogue.
+
+## Browse by job
+
+| Job | What you get |
+| --- | --- |
+| [Review a draft before sending](skills/emvy-review/) | A verdict, the unsupported wording and a corrected draft. |
+| [Map a recurring workflow](skills/workflow-mapping/) | Handoffs, active time, waiting time and a small change to try. |
+| [Hand over a client project](skills/delivery-handover/) | Acceptance status, open tasks and a sign-off request. |
+| [Find missing internal links](skills/internal-link-planner/) | Unreachable pages and a specific place to add each useful link. |
+| [Compare AI citations](skills/geo-citation-check/) | A per-engine breakdown of mentions, citations and missing observations. |
+| [Find Australian business candidates](docs/aus-business-finder/) | A source-linked shortlist. Public beta for Hermes. |
+| [Draft an outreach sequence](skills/dusk-outreach-sequencing/SKILL.md) | First-touch email and follow-up drafts from an offer and prospect evidence. Public beta for Hermes. |
+
+## Existing Hermes packages
 
 ```sh
 hermes skills install JakeMarchin-Vincent/skills/aus-business-finder-mv
@@ -28,7 +57,7 @@ The former nested path `skills/outreach/dusk-outreach-sequencing` contained an u
 
 Its [MIT notice](skills/aus-business-finder-mv/references/LICENSE.md) covers that package. Invoke `/aus-business-finder-mv` in a new Hermes session for predictable use; natural activation was inconsistent in testing. The [0.4.0 development evaluation](docs/aus-business-finder/EVALUATION-0.4.0.md) and [earlier eight-case evaluation](docs/aus-business-finder/EVALUATION.md) report both sourced candidates and misses. This is a source-linked discovery aid, not a verified directory or a demonstrated improvement over ordinary research.
 
-## Legacy operations document
+### Legacy operations document
 
 The EMVY-specific outreach operations document has been removed from the current tree. It was not a portable skill and should be maintained only in an approved private location. **Removing a file from the current branch does not erase its earlier public Git history.** Assess any prior operational disclosure separately.
 
