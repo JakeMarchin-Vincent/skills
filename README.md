@@ -29,6 +29,8 @@ If this caught something you would have sent, a star helps other people find the
 | Job | What you get |
 | --- | --- |
 | [Review a draft before sending](skills/emvy-review/) | A verdict, the unsupported wording and a corrected draft. |
+| [Brief a writer](skills/content-brief/) | A one-page article assignment built from reader questions and source notes. |
+| [Audit saved web pages](skills/seo-page-audit/) | A local HTML inventory and the first page titles and headings to fix. |
 | [Map a recurring workflow](skills/workflow-mapping/) | Handoffs, active time, waiting time and a small change to try. |
 | [Hand over a client project](skills/delivery-handover/) | Acceptance status, open tasks and a sign-off request. |
 | [Find missing internal links](skills/internal-link-planner/) | Unreachable pages and a specific place to add each useful link. |
@@ -64,3 +66,7 @@ The EMVY-specific outreach operations document has been removed from the current
 ## Verification
 
 Test the published revision in a clean Hermes installation; local package checks and a synthetic agent trial do not establish performance across models, hosts, jurisdictions or real campaigns. No bundled skill in this repository grants permission to send outreach or change external records.
+
+## Other skill collections
+
+For engineering workflows, see [Matt Pocock’s skills](https://github.com/mattpocock/skills). For skills distributed with Hermes, see the [Hermes Agent repository](https://github.com/NousResearch/hermes-agent/tree/main/skills).
