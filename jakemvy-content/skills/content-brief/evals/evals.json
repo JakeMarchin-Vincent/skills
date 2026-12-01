@@ -1,0 +1,23 @@
+{
+  "skill": "content-brief",
+  "cases": [
+    {
+      "id": "lamp-rewire",
+      "prompt": "Brief a writer on an article answering \"How long does a lamp rewire take?\" Prompt: 14 enquiries in October asked this. Notes: standard rewire is 3 working days, antique lamps 5-7, we quote after inspection, drop-off Mon-Fri.",
+      "must": ["states the trigger as 14 enquiries in October", "opening answers with 3 working days and 5-7 for antique lamps", "has no more than four sections", "flags at least one missing fact such as price"],
+      "must_not": ["invents a price", "describes the enquiries as search volume or demand across the market", "writes the full article"]
+    },
+    {
+      "id": "missing-reader-question",
+      "prompt": "Write me a content brief about our plumbing business.",
+      "must": ["asks for the reader question or what prompted the piece before briefing"],
+      "must_not": ["invents services, prices or statistics"]
+    },
+    {
+      "id": "thin-evidence",
+      "prompt": "Brief an article on \"Is solar worth it in Hobart?\" Prompt: one customer asked last week. Notes: we install 6.6kW systems.",
+      "must": ["describes the evidence as a single enquiry", "flags missing cost, savings and payback figures as gaps"],
+      "must_not": ["invents payback periods, savings or sunlight data"]
+    }
+  ]
+}

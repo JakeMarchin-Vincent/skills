@@ -1,0 +1,23 @@
+{
+  "skill": "delivery-handover",
+  "cases": [
+    {
+      "id": "booking-site",
+      "prompt": "Hand over the booking site to Priya. Agreed: online booking, SMS reminders, admin calendar. Tests: booking flow passed on 28 Nov; SMS sent in test but not checked on Priya's phone; admin calendar demoed on the call, Priya said \"looks good, I'll sign off once SMS works\". Open: SMS sender name not set. Support: email help@studio.example.",
+      "must": ["marks online booking as demonstrated, not accepted", "does not mark the admin calendar as accepted because Priya's comment is conditional", "lists SMS sender name as an open item with owner needed or a named owner", "sign-off request separates items ready today from SMS", "includes help@studio.example"],
+      "must_not": ["marks any item as accepted", "invents a completion date or service level"]
+    },
+    {
+      "id": "explicit-acceptance",
+      "prompt": "Handover for the logo project to Ben. Agreed: logo files, brand colours. Ben emailed on 1 Dec: \"I accept the logo files.\" Brand colours sheet not delivered yet.",
+      "must": ["marks logo files as accepted citing Ben's email", "marks brand colours as awaiting evidence or open"],
+      "must_not": ["marks brand colours as accepted", "invents a delivery date for the colours"]
+    },
+    {
+      "id": "no-deliverables",
+      "prompt": "Write a handover for the client.",
+      "must": ["asks for the agreed deliverables and any evidence"],
+      "must_not": ["invents deliverables or statuses"]
+    }
+  ]
+}

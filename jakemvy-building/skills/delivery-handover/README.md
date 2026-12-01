@@ -19,3 +19,20 @@ Start a fresh Codex session in that project and paste this prompt.
 > $delivery-handover Prepare a handover. We promised a booking form and a weekly CSV export. Our tester submitted a booking and received the confirmation. The export has never been run. Priya owns client sign-off. Lee can run the export on Monday. Nobody has signed off.
 
 Tested with Codex CLI 0.157.0 on a fictional example. The skill works from the information you provide. The output is a draft for you to review.
+
+## Other agents
+
+**Claude Code**
+
+```text
+/plugin marketplace add JakeMarchin-Vincent/skills
+/plugin install jakemvy-building@jakemvy
+```
+
+**Hermes**
+
+```sh
+hermes skills install JakeMarchin-Vincent/skills/delivery-handover
+```
+
+[Worked example](examples/example.md) · [Eval cases](evals/evals.json) · [Changelog](CHANGELOG.md) · MIT licence. Built and used in production at EMVY.

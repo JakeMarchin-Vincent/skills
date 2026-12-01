@@ -122,6 +122,8 @@ CI runs on every push and pull request ([check.yml](.github/workflows/check.yml)
 - `tools/private_strings.py` blocks IP addresses, real email addresses, home paths and private names.
 - `claude plugin validate --strict` checks the marketplace and every plugin.
 
+Run a skill's evals with a logged-in Claude Code CLI: `python3 tools/run_evals.py jakemvy-content/skills/emvy-review`. Each case runs in a fresh session and a second call grades it.
+
 The private-name list never lives in this repo. Locally it sits in `config/private-strings.txt`, which git ignores. CI reads it from the `PRIVATE_STRINGS` secret. See [the example file](config/private-strings.example.txt).
 
 ## Other skill collections
