@@ -1,0 +1,17 @@
+{
+  "name": "jakemvy-voice",
+  "description": "Writing that reads like a person wrote it.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jake Marchin-Vincent",
+    "url": "https://github.com/JakeMarchin-Vincent"
+  },
+  "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-voice",
+  "license": "MIT",
+  "repository": "https://github.com/JakeMarchin-Vincent/skills",
+  "keywords": [
+    "jakemvy",
+    "emvy",
+    "voice"
+  ]
+}

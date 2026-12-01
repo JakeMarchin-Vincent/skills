@@ -1,0 +1,43 @@
+{
+  "category_prefix": "jakemvy-",
+  "author": "Jake Marchin-Vincent",
+  "org": "EMVY",
+  "max_name": 64,
+  "max_description": 60,
+  "required_sections": [
+    "When",
+    "Prereq",
+    "Run",
+    "Procedure",
+    "Pitfalls",
+    "Verify"
+  ],
+  "required_files": [
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "evals/evals.json"
+  ],
+  "min_eval_cases": 3,
+  "legacy_skills": {
+    "aus-business-finder-mv": "Published before the template. Exempt from sections and package files until its next version.",
+    "dusk-outreach-sequencing": "Published before the template. Exempt from sections and package files until its next version.",
+    "emvy-review": "Published 27 Nov 2026 before the template. Exempt from sections, package files and the 60-char description until its next version.",
+    "content-brief": "Published 27 Nov 2026 before the template. Exempt from sections, package files and the 60-char description until its next version.",
+    "seo-page-audit": "Published 27 Nov 2026 before the template. Exempt from sections, package files and the 60-char description until its next version.",
+    "internal-link-planner": "Published 27 Nov 2026 before the template. Exempt from sections, package files and the 60-char description until its next version.",
+    "geo-citation-check": "Published 27 Nov 2026 before the template. Exempt from sections, package files and the 60-char description until its next version.",
+    "workflow-mapping": "Published 27 Nov 2026 before the template. Exempt from sections, package files and the 60-char description until its next version.",
+    "delivery-handover": "Published 27 Nov 2026 before the template. Exempt from sections, package files and the 60-char description until its next version."
+  },
+  "allowed_email_domains": [
+    "example.com",
+    "example.org",
+    "example.net",
+    "users.noreply.github.com"
+  ],
+  "allowed_ips": [
+    "0.0.0.0",
+    "127.0.0.1"
+  ]
+}

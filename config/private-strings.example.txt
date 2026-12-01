@@ -1,0 +1,6 @@
+# Private-name list for tools/private_strings.py. One name per line.
+# Copy to config/private-strings.txt (git-ignored) for local runs.
+# In CI, store the same lines in the PRIVATE_STRINGS repository secret.
+# Never commit real names here: this repo is public.
+Example Client Pty Ltd
+example-internal-host

@@ -6,7 +6,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PACKAGE = ROOT / "skills" / "aus-business-finder-mv"
+PACKAGE = ROOT / "jakemvy-leads" / "skills" / "aus-business-finder-mv"
 SKILL = PACKAGE / "SKILL.md"
 
 
@@ -27,7 +27,7 @@ class AustralianBusinessFinderPackageTest(unittest.TestCase):
         self.assertIn("Australian business", description)
         self.assertRegex(frontmatter, r"(?m)^version: \d+\.\d+\.\d+$")
         self.assertTrue(body.strip())
-        self.assertNotIn("/home/dusk/", text)
+        self.assertNotRegex(text, r"/(home|Users)/\w")
 
     def test_every_package_reference_resolves_inside_package(self):
         files = [SKILL, *PACKAGE.glob("references/*.md")]

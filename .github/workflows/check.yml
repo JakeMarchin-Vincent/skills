@@ -1,0 +1,57 @@
+name: check
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  secrets:
+    name: gitleaks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  catalogue:
+    name: lint, private strings, tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Skill and marketplace lint
+        run: python3 tools/lint_skills.py
+      - name: Private-string gate
+        env:
+          PRIVATE_STRINGS: ${{ secrets.PRIVATE_STRINGS }}
+        run: |
+          if [ -z "$PRIVATE_STRINGS" ] && [ "${{ github.event_name }}" = "push" ]; then
+            echo "::error::PRIVATE_STRINGS secret is not set; private names are not being checked."
+            exit 1
+          fi
+          python3 tools/private_strings.py
+      - name: Unit tests
+        run: python3 -m unittest discover -s tests
+
+  plugins:
+    name: claude plugin validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate marketplace and every plugin
+        run: |
+          npm install -g @anthropic-ai/claude-code@2.1.332
+          claude plugin validate --strict .
+          for dir in jakemvy-*/; do claude plugin validate --strict "$dir"; done

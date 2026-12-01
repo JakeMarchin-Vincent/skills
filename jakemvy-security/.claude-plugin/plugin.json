@@ -1,0 +1,17 @@
+{
+  "name": "jakemvy-security",
+  "description": "Secret scanning, audits and safe defaults.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jake Marchin-Vincent",
+    "url": "https://github.com/JakeMarchin-Vincent"
+  },
+  "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-security",
+  "license": "MIT",
+  "repository": "https://github.com/JakeMarchin-Vincent/skills",
+  "keywords": [
+    "jakemvy",
+    "emvy",
+    "security"
+  ]
+}

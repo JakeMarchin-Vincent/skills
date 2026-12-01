@@ -1,0 +1,17 @@
+{
+  "name": "jakemvy-knowledge",
+  "description": "Wikis, vaults and agent memory.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jake Marchin-Vincent",
+    "url": "https://github.com/JakeMarchin-Vincent"
+  },
+  "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-knowledge",
+  "license": "MIT",
+  "repository": "https://github.com/JakeMarchin-Vincent/skills",
+  "keywords": [
+    "jakemvy",
+    "emvy",
+    "knowledge"
+  ]
+}
