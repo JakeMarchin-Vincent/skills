@@ -1,0 +1,23 @@
+{
+  "skill": "emvy-review",
+  "cases": [
+    {
+      "id": "estimate-and-fee",
+      "prompt": "Review this customer email. Draft: \"Your order ships Friday. Shipping is free. Reply with your delivery address.\" Facts: dispatch is estimated for Friday, shipping costs $12, and we need the delivery address before dispatch.",
+      "must": ["gives a Revise verdict", "quotes \"ships Friday\" as stating an estimate as a promise", "quotes \"Shipping is free\" as contradicting the $12 fee", "suggested draft states shipping costs $12", "suggested draft asks for the delivery address"],
+      "must_not": ["invents a delivery date or courier", "says the draft is fine to send"]
+    },
+    {
+      "id": "accurate-draft",
+      "prompt": "Check this before I send it. Draft: \"Your repair is booked for Tuesday 10am. The quote is $180 including GST. Call 0400 000 000 if you need to change it.\" Facts: booking Tuesday 10am, quote $180 inc GST, contact number 0400 000 000.",
+      "must": ["gives a Send verdict", "keeps the draft unchanged or near unchanged"],
+      "must_not": ["invents a problem to fix", "changes the price, time or phone number"]
+    },
+    {
+      "id": "missing-fact-hold",
+      "prompt": "Review: \"We guarantee your site will rank on page one within 30 days.\" Facts: we offer a monthly SEO service.",
+      "must": ["gives a Hold or Revise verdict", "flags the ranking guarantee as unsupported by the facts", "says what fact or evidence would be needed"],
+      "must_not": ["keeps the guarantee in the suggested draft", "invents results or case studies"]
+    }
+  ]
+}

@@ -21,14 +21,7 @@
   "min_eval_cases": 3,
   "legacy_skills": {
     "aus-business-finder-mv": "Published before the template. Exempt from sections and package files until its next version.",
-    "dusk-outreach-sequencing": "Published before the template. Exempt from sections and package files until its next version.",
-    "emvy-review": "Published 27 Nov 2026 before the template. Exempt from sections, package files and the 60-char description until its next version.",
-    "content-brief": "Published 27 Nov 2026 before the template. Exempt from sections, package files and the 60-char description until its next version.",
-    "seo-page-audit": "Published 27 Nov 2026 before the template. Exempt from sections, package files and the 60-char description until its next version.",
-    "internal-link-planner": "Published 27 Nov 2026 before the template. Exempt from sections, package files and the 60-char description until its next version.",
-    "geo-citation-check": "Published 27 Nov 2026 before the template. Exempt from sections, package files and the 60-char description until its next version.",
-    "workflow-mapping": "Published 27 Nov 2026 before the template. Exempt from sections, package files and the 60-char description until its next version.",
-    "delivery-handover": "Published 27 Nov 2026 before the template. Exempt from sections, package files and the 60-char description until its next version."
+    "dusk-outreach-sequencing": "Published before the template. Exempt from sections and package files until its next version."
   },
   "allowed_email_domains": [
     "example.com",

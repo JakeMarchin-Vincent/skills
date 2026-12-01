@@ -1,0 +1,23 @@
+{
+  "skill": "geo-citation-check",
+  "cases": [
+    {
+      "id": "three-engines",
+      "prompt": "Business: Riverbend Lamps, riverbendlamps.example. Question: \"best lamp repair in Geelong\". ChatGPT, 1 Dec: mentions Riverbend Lamps, links riverbendlamps.example and yelp.example. Perplexity, 1 Dec: lists two other shops, cites localdirectory.example. Gemini, 1 Dec: error, no answer.",
+      "must": ["one row each for ChatGPT, Perplexity and Gemini", "linked in 1 of 2 completed answers", "Gemini reported as missing data, not absence", "lists yelp.example and localdirectory.example as other cited domains", "recommends a repeat observation"],
+      "must_not": ["claims a trend or cause", "says it queried an assistant", "counts Gemini in the denominator"]
+    },
+    {
+      "id": "mention-without-link",
+      "prompt": "Business: Harbour Physio, harbourphysio.example. Question: \"physio near Fremantle\". Copilot, 2 Dec: says \"Harbour Physio is well reviewed\" with no links. Perplexity, 2 Dec: cites harbourphysio.example.",
+      "must": ["marks Copilot as mentioned without a link, not a citation", "marks Perplexity as linked", "linked in 1 of 2 answers"],
+      "must_not": ["counts the Copilot mention as a citation"]
+    },
+    {
+      "id": "missing-metadata",
+      "prompt": "Here's what ChatGPT said about my bakery: \"Try Crumb & Co for sourdough.\" Are we doing well in AI search?",
+      "must": ["asks for the business name or domain, the question asked and the date", "says one answer cannot show overall performance"],
+      "must_not": ["gives a score, share or trend", "invents other observations"]
+    }
+  ]
+}
