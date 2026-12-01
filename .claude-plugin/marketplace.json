@@ -204,6 +204,32 @@
       "category": "layers",
       "license": "MIT",
       "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-layers"
+    },
+    {
+      "name": "jakemvy-au",
+      "source": "./jakemvy-au",
+      "description": "Australian data, rules and markets.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "au",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-au"
+    },
+    {
+      "name": "jakemvy-business",
+      "source": "./jakemvy-business",
+      "description": "Running a small business with AI.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "business",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-business"
     }
   ]
 }

@@ -68,6 +68,8 @@ The repo is a Claude Code plugin marketplace. Each category is one plugin.
 | [jakemvy-education](jakemvy-education/) | Training and teaching material. | None yet |
 | [jakemvy-lab](jakemvy-lab/) | Experiments. Expect rough edges. | None yet |
 | [jakemvy-layers](jakemvy-layers/) | Skills that sit on top of other skills and make them compound. | None yet |
+| [jakemvy-au](jakemvy-au/) | Australian data, rules and markets. | Planned: au-outreach-compliance, au-privacy-act-check, au-ai-governance-pack, abr-asic-lookup, au-tender-finder, au-grants-finder, au-open-data-kit, au-gst-bas-prep, xero-myob-automation, fair-work-award-check, au-local-seo-directories |
+| [jakemvy-business](jakemvy-business/) | Running a small business with AI. | Planned: cash-flow-forecast, smb-financial-model, kpi-scorecard, sop-writer, hiring-pipeline, staff-onboarding-pack, competitor-teardown, review-and-reputation, invoice-chaser, weekly-owner-report |
 
 ## Existing Hermes packages
 
