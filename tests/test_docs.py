@@ -48,7 +48,7 @@ class Checker(unittest.TestCase):
         retired = self.root.parent / 'list.txt'
         retired.write_text('fictional-orbit/old-moon\n')
         self.doc.write_text('https://github.com/Fictional-Orbit/OLD-MOON/issues/2\n'
-                            'git@github.com:fictional-orbit/old-moon.git\n'
+                            'ssh://github.com/fictional-orbit/old-moon.git\n'
                             'fictional-orbit/old-moon#1\n'
                             'https://github.com/fictional-orbit/old-moon-new\n'
                             'https://example.invalid/fictional-orbit/old-moon\n')
