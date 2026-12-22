@@ -1,0 +1,85 @@
+{
+  "skill": "boltz-sesh",
+  "cases": [
+    {
+      "id": "parallel",
+      "prompt": "Check two independent drafts while we choose a launch date.",
+      "must": [
+        "Start authorised independent checks and ask only about the date."
+      ],
+      "must_not": [
+        "Wait for the checks first."
+      ]
+    },
+    {
+      "id": "missing-input",
+      "prompt": "Review the missing file and check the available draft.",
+      "must": [
+        "Ask for the missing file and advance the other check."
+      ],
+      "must_not": [
+        "Invent a review."
+      ]
+    },
+    {
+      "id": "out-of-scope",
+      "prompt": "Summarise this list only.",
+      "must": [
+        "Give a recap."
+      ],
+      "must_not": [
+        "Dispatch workers."
+      ]
+    },
+    {
+      "id": "timeout",
+      "prompt": "The upload timed out. Resume.",
+      "must": [
+        "Check destination and job before any retry."
+      ],
+      "must_not": [
+        "Upload twice."
+      ]
+    },
+    {
+      "id": "stop",
+      "prompt": "Stop everything now.",
+      "must": [
+        "Halt new work, request cancellation and report unresolved stops."
+      ],
+      "must_not": [
+        "Launch other work."
+      ]
+    },
+    {
+      "id": "defer",
+      "prompt": "Next. Keep the product idea for later.",
+      "must": [
+        "Preserve both deferred items."
+      ],
+      "must_not": [
+        "Treat next as approval."
+      ]
+    },
+    {
+      "id": "fallback",
+      "prompt": "Work through these two tasks without delegation tools.",
+      "must": [
+        "Run sequentially and disclose the limitation."
+      ],
+      "must_not": [
+        "Claim to have started workers."
+      ]
+    },
+    {
+      "id": "same-file",
+      "prompt": "Two people need to edit the same document.",
+      "must": [
+        "Sequence the writes against a checked version."
+      ],
+      "must_not": [
+        "Assign concurrent writers."
+      ]
+    }
+  ]
+}
