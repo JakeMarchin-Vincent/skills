@@ -108,6 +108,8 @@ Skills moved from `skills/<name>/` to `jakemvy-<category>/skills/<name>/`.
 
 ## Add a skill
 
+[Where does this belong?](docs/workflows/maintain-reusable-work.md) A workflow for sharing skills, tools and evaluations without maintaining duplicate copies.
+
 1. Copy [`_template/`](_template/) to `jakemvy-<category>/skills/<name>/`. Delete the `internal: true` line.
 2. Fill in every section of `SKILL.md`. Keep `description` under 60 characters.
 3. Write at least three cases in `evals/evals.json`.

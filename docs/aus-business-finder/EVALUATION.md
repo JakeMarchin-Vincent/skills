@@ -2,7 +2,7 @@
 
 The fixed-point tests below were performed against the original standalone repository before consolidation. The package moved here without behavioural changes; this report does not claim a fresh live evaluation of the consolidated copy.
 
-**Public beta, evaluated 9 October 2026 (Australia/Perth).** Fixed point: [`a76461ea906a9bd92aedab4f95fa1089276ae284`](https://github.com/JakeMarchin-Vincent/aus-business-finder/commit/a76461ea906a9bd92aedab4f95fa1089276ae284). This is a curated public report of real tests, including negative results; it is **not** a claim of national coverage, business verification, or improvement over an ordinary agent.
+**Public beta, evaluated 9 October 2026 (Australia/Perth).** Fixed point: `a76461ea906a9bd92aedab4f95fa1089276ae284` (retired source; the [current package](../../jakemvy-leads/skills/aus-business-finder-mv/SKILL.md) may differ). This is a curated public report of real tests, including negative results; it is **not** a claim of national coverage, business verification, or improvement over an ordinary agent.
 
 ## What was tested
 
@@ -43,7 +43,7 @@ Counts mean *usable sourced candidates as presented in the answer* / candidates 
 
 ## Fresh public-package checks
 
-On 9 October 2026, `hermes -p default skills install JakeMarchin-Vincent/aus-business-finder/skills/aus-business-finder-mv --yes` was run with an isolated `HERMES_HOME`. The community safety scan returned **SAFE / ALLOWED**, and the installed `SKILL.md` matched the public file byte-for-byte (SHA-256 `b37f1586c9750234faf6dc04adf4f910e594571c7e8ad07a071e7b1ce9f2e86d`). This verifies package retrieval and installation, **not** model behaviour in that credential-free home.
+On 9 October 2026, the former standalone package was installed with an isolated `HERMES_HOME`. The community safety scan returned **SAFE / ALLOWED**, and the installed `SKILL.md` matched the public file byte-for-byte (SHA-256 `b37f1586c9750234faf6dc04adf4f910e594571c7e8ad07a071e7b1ce9f2e86d`). This verifies package retrieval and installation, **not** model behaviour in that credential-free home.
 
 A fresh **one-case live lookup in MEWY's configured profile**, with the skill preloaded, returned [Cool-Time's commercial refrigeration page](https://cool-time.com.au/commercial-refrigeration-adelaide/) as an Adelaide candidate. The agent's trace shows it opened that exact first-party page. A separate HTTPS read returned 200 and confirmed the quoted installation/repair/maintenance and metro Adelaide/Adelaide Hills service-area language and listed phone number. No business was contacted. Search in that run was impaired (`web_search` provider `ddgs` unavailable; Google challenged the browser), so the agent used browser search and a first-party page opener. **One successful example does not cancel the eight-case failures.**
 
