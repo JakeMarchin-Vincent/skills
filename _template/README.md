@@ -2,7 +2,7 @@
 
 One line on what it does.
 
-![Demo](examples/demo.gif)
+[See the worked example](examples/example.md)
 <!-- Replace with a short screen recording of a real run. Keep it under 5 MB. -->
 
 ## Install
