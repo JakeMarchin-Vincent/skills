@@ -1,6 +1,6 @@
 # Where does this belong? A workflow for building in public
 
-**Proposal for review.** Start with the job someone wants to do. Give each piece one maintained home. Make it easy to find from every product, agent and workflow that uses it. Keep the work usable without a particular dashboard, agent runner or model.
+Start with the job someone wants to do. Give each piece one maintained home. Make it easy to find from every product, agent and workflow that uses it. Keep the work usable without a particular dashboard, agent runner or model.
 
 ## Start with a real change
 
@@ -91,6 +91,19 @@ Version the skill, role instructions, rubric, sample set, model, tools and host 
 ## 6. Keep the catalogue current
 
 On a proposed change, check links, install paths, versions, duplicate IDs, changed dependencies, private strings and tests. After release, refresh the entry from the confirmed release. The dashboard reads this information; it does not own another editable copy. On ordinary review rounds inspect only exceptions: broken links, stale references, missing owners, unsupported claims, failed installs and waiting upgrades. Report each with one owner and next step. Do not auto-upgrade, auto-publish or open a second ticket for an existing problem.
+
+### Run the documentation check
+
+From the catalogue root with Python 3.12 or later:
+
+```sh
+python3 tools/check_docs.py .
+python3 -m unittest discover -s tests
+```
+
+The existing test job runs this check on proposed changes. It checks common Markdown file links and images in a stationary checkout. It skips symbolic links. It cannot prove a heading exists, an external page loads or an installation works.
+
+For a retirement review, run `python3 tools/check_docs.py . --retired /path/to/retired.txt`. Supply one `owner/repository` per line outside the checkout. Keep private names and the resulting report local. Scan non-Markdown configuration and deployment settings separately. Test the replacement instructions in a clean project before retiring the old source.
 
 ### Worked example: map a workflow, then review the explanation
 
