@@ -53,7 +53,7 @@ The repo is a Claude Code plugin marketplace. Each category is one plugin.
 
 | Category | What it covers | Skills |
 | --- | --- | --- |
-| [jakemvy-agents](jakemvy-agents/) | Set up, run and coordinate AI agents. | None yet |
+| [jakemvy-agents](jakemvy-agents/) | Set up, run and coordinate AI agents. | [boltz-sesh](jakemvy-agents/skills/boltz-sesh/) |
 | [jakemvy-building](jakemvy-building/) | Specs, tickets, reviews and releases for software. | [delivery-handover](jakemvy-building/skills/delivery-handover/) |
 | [jakemvy-design](jakemvy-design/) | UI direction, polish and motion. | None yet |
 | [jakemvy-sales](jakemvy-sales/) | Outreach, pitches and pipeline work. | [dusk-outreach-sequencing](jakemvy-sales/skills/dusk-outreach-sequencing/SKILL.md) |
