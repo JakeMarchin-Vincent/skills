@@ -40,6 +40,16 @@ If this caught something you would have sent, a star helps other people find the
 | [Find Australian business candidates](docs/aus-business-finder/) | A source-linked shortlist. Public beta for Hermes. |
 | [Draft an outreach sequence](jakemvy-sales/skills/dusk-outreach-sequencing/SKILL.md) | First-touch email and follow-up drafts from an offer and prospect evidence. Public beta for Hermes. |
 
+## Install in your assistant
+
+Installation differs by harness. Install separately for each one you use.
+
+- **ChatGPT / Codex:** `npx --yes skills@1.9.1 add JakeMarchin-Vincent/skills --skill emvy-review --agent codex --copy --yes` (needs Git and Node.js)
+- **Claude Code:** the plugin marketplace below
+- **Hermes:** `hermes skills install JakeMarchin-Vincent/skills/aus-business-finder-mv`
+
+Review a skill before installing it. A direct install is not an official catalogue listing or endorsement. Start a fresh session after installing.
+
 ## Install in Claude Code
 
 The repo is a Claude Code plugin marketplace. Each category is one plugin.
@@ -105,6 +115,29 @@ Skills moved from `skills/<name>/` to `jakemvy-<category>/skills/<name>/`.
 - `npx skills add JakeMarchin-Vincent/skills --skill <name>` still works. The installer reads the marketplace file and finds each plugin's skills.
 - The short Hermes identifier `JakeMarchin-Vincent/skills/<name>` still works. Hermes finds the skill by name anywhere in the repo.
 - The long form `JakeMarchin-Vincent/skills/skills/dusk-outreach-sequencing` no longer works. Use the short form.
+
+## What's inside
+
+- `jakemvy-<category>/skills/<name>/` — one skill, with `SKILL.md` (what it does, when to use it, how), `evals/` (the cases that prove it), and `references/` (the fine print, licences, implementation contracts).
+- `docs/` — workflow guides and the documentation for tools like the business finder.
+- `tools/` — the checkers and linters that run on every change.
+- `config/` — local settings and an example file for private strings.
+
+## How it works
+
+1. Install the skill for your assistant (above).
+2. Open a fresh session and use it: `/emvy-review` in Hermes, or the skill by name in Codex/ChatGPT or Claude Code.
+3. The skill works from the facts you paste. It flags unsupported promises, missing caveats and unsafe steps, and gives a corrected draft.
+4. Its evals are the proof: the cases in each skill's `evals/` folder are the tests. If a case fails, the skill is not ready.
+5. Every push runs the checks below, so the catalogue stays clean.
+
+## When something goes wrong
+
+- **The skill doesn't trigger.** Start a fresh session and name it directly (`/emvy-review` or the skill name). Check it is installed in the right place for that harness.
+- **A path error after the December move.** Use the short form: `JakeMarchin-Vincent/skills/<name>`, not the old nested path.
+- **The npx install fails.** It needs Git and Node.js. Without them, use the Claude Code or Hermes route.
+- **Something behaves oddly.** Ask your assistant to diagnose it: "figure out what went wrong with the skills in this session." It can read the transcript and tell you what happened.
+- **Nothing is sent.** No skill in this repo sends outreach or changes external records on its own. If a draft looks ready to send, check the facts again first.
 
 ## Add a skill
 
