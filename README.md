@@ -74,7 +74,7 @@ The repo is a Claude Code plugin marketplace. Each category is one plugin.
 | [jakemvy-research](jakemvy-research/) | Company, market and topic research. | None yet |
 | [jakemvy-knowledge](jakemvy-knowledge/) | Wikis, vaults and agent memory. | None yet |
 | [jakemvy-security](jakemvy-security/) | Secret scanning, audits and safe defaults. | None yet |
-| [jakemvy-media](jakemvy-media/) | Images, video and audio. | None yet |
+| [jakemvy-media](jakemvy-media/) | Images, video and audio. | [video-studio](jakemvy-media/skills/video-studio/) |
 | [jakemvy-education](jakemvy-education/) | Training and teaching material. | None yet |
 | [jakemvy-lab](jakemvy-lab/) | Experiments. Expect rough edges. | None yet |
 | [jakemvy-layers](jakemvy-layers/) | Skills that sit on top of other skills and make them compound. | None yet |
