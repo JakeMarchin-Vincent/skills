@@ -89,19 +89,6 @@
       "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-content"
     },
     {
-      "name": "jakemvy-voice",
-      "source": "./jakemvy-voice",
-      "description": "Writing that reads like a person wrote it.",
-      "version": "0.1.0",
-      "author": {
-        "name": "Jake Marchin-Vincent",
-        "url": "https://github.com/JakeMarchin-Vincent"
-      },
-      "category": "voice",
-      "license": "MIT",
-      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-voice"
-    },
-    {
       "name": "jakemvy-automation",
       "source": "./jakemvy-automation",
       "description": "Browser tasks, schedules and integrations.",
@@ -128,32 +115,6 @@
       "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-research"
     },
     {
-      "name": "jakemvy-knowledge",
-      "source": "./jakemvy-knowledge",
-      "description": "Wikis, vaults and agent memory.",
-      "version": "0.1.0",
-      "author": {
-        "name": "Jake Marchin-Vincent",
-        "url": "https://github.com/JakeMarchin-Vincent"
-      },
-      "category": "knowledge",
-      "license": "MIT",
-      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-knowledge"
-    },
-    {
-      "name": "jakemvy-security",
-      "source": "./jakemvy-security",
-      "description": "Secret scanning, audits and safe defaults.",
-      "version": "0.1.0",
-      "author": {
-        "name": "Jake Marchin-Vincent",
-        "url": "https://github.com/JakeMarchin-Vincent"
-      },
-      "category": "security",
-      "license": "MIT",
-      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-security"
-    },
-    {
       "name": "jakemvy-media",
       "source": "./jakemvy-media",
       "description": "Images, video and audio.",
@@ -165,45 +126,6 @@
       "category": "media",
       "license": "MIT",
       "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-media"
-    },
-    {
-      "name": "jakemvy-education",
-      "source": "./jakemvy-education",
-      "description": "Training and teaching material.",
-      "version": "0.1.0",
-      "author": {
-        "name": "Jake Marchin-Vincent",
-        "url": "https://github.com/JakeMarchin-Vincent"
-      },
-      "category": "education",
-      "license": "MIT",
-      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-education"
-    },
-    {
-      "name": "jakemvy-lab",
-      "source": "./jakemvy-lab",
-      "description": "Experiments. Expect rough edges.",
-      "version": "0.1.0",
-      "author": {
-        "name": "Jake Marchin-Vincent",
-        "url": "https://github.com/JakeMarchin-Vincent"
-      },
-      "category": "lab",
-      "license": "MIT",
-      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-lab"
-    },
-    {
-      "name": "jakemvy-layers",
-      "source": "./jakemvy-layers",
-      "description": "Skills that sit on top of other skills and make them compound.",
-      "version": "0.1.0",
-      "author": {
-        "name": "Jake Marchin-Vincent",
-        "url": "https://github.com/JakeMarchin-Vincent"
-      },
-      "category": "layers",
-      "license": "MIT",
-      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-layers"
     }
   ]
 }

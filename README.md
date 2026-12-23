@@ -35,6 +35,11 @@ If this caught something you would have sent, a star helps other people find the
 | [Audit saved web pages](jakemvy-content/skills/seo-page-audit/) | A local HTML inventory and the first page titles and headings to fix. |
 | [Map a recurring workflow](jakemvy-automation/skills/workflow-mapping/) | Handoffs, active time, waiting time and a small change to try. |
 | [Hand over a client project](jakemvy-building/skills/delivery-handover/) | Acceptance status, open tasks and a sign-off request. |
+| [Get an app ready for testers](jakemvy-building/skills/app-test-readiness/) | An ordered plan, a spec and tickets. |
+| [Map an app end to end](jakemvy-building/skills/product-journey/) | The status of every step and the worst break. |
+| [Audit a live web app](jakemvy-building/skills/build-audit/) | A 12 area scorecard and ranked gaps. |
+| [Add or review app motion](jakemvy-design/skills/elite-motion/) | A motion map with reduced motion fallbacks. |
+| [Research one company](jakemvy-research/skills/account-deep-dive/) | Labelled facts and a map of where you could help. |
 | [Find missing internal links](jakemvy-content/skills/internal-link-planner/) | Unreachable pages and a specific place to add each useful link. |
 | [Compare AI citations](jakemvy-content/skills/geo-citation-check/) | A per-engine breakdown of mentions, citations and missing observations. |
 | [Find Australian business candidates](docs/aus-business-finder/) | A source-linked shortlist. Public beta for Hermes. |
@@ -64,20 +69,14 @@ The repo is a Claude Code plugin marketplace. Each category is one plugin.
 | Category | What it covers | Skills |
 | --- | --- | --- |
 | [jakemvy-agents](jakemvy-agents/) | Set up, run and coordinate AI agents. | [boltz-sesh](jakemvy-agents/skills/boltz-sesh/) |
-| [jakemvy-building](jakemvy-building/) | Specs, tickets, reviews and releases for software. | [delivery-handover](jakemvy-building/skills/delivery-handover/) |
-| [jakemvy-design](jakemvy-design/) | UI direction, polish and motion. | None yet |
+| [jakemvy-building](jakemvy-building/) | Specs, tickets, reviews and releases for software. | [delivery-handover](jakemvy-building/skills/delivery-handover/), [app-test-readiness](jakemvy-building/skills/app-test-readiness/), [product-journey](jakemvy-building/skills/product-journey/), [build-audit](jakemvy-building/skills/build-audit/) |
+| [jakemvy-design](jakemvy-design/) | UI direction, polish and motion. | [elite-motion](jakemvy-design/skills/elite-motion/) |
 | [jakemvy-sales](jakemvy-sales/) | Outreach, pitches and pipeline work. | [dusk-outreach-sequencing](jakemvy-sales/skills/dusk-outreach-sequencing/SKILL.md) |
 | [jakemvy-leads](jakemvy-leads/) | Find and qualify prospects. | [aus-business-finder-mv](jakemvy-leads/skills/aus-business-finder-mv/SKILL.md) |
 | [jakemvy-content](jakemvy-content/) | Articles, posts, newsletters and SEO. | [emvy-review](jakemvy-content/skills/emvy-review/), [content-brief](jakemvy-content/skills/content-brief/), [seo-page-audit](jakemvy-content/skills/seo-page-audit/), [internal-link-planner](jakemvy-content/skills/internal-link-planner/), [geo-citation-check](jakemvy-content/skills/geo-citation-check/) |
-| [jakemvy-voice](jakemvy-voice/) | Writing that reads like a person wrote it. | None yet |
 | [jakemvy-automation](jakemvy-automation/) | Browser tasks, schedules and integrations. | [workflow-mapping](jakemvy-automation/skills/workflow-mapping/) |
-| [jakemvy-research](jakemvy-research/) | Company, market and topic research. | None yet |
-| [jakemvy-knowledge](jakemvy-knowledge/) | Wikis, vaults and agent memory. | None yet |
-| [jakemvy-security](jakemvy-security/) | Secret scanning, audits and safe defaults. | None yet |
+| [jakemvy-research](jakemvy-research/) | Company, market and topic research. | [account-deep-dive](jakemvy-research/skills/account-deep-dive/) |
 | [jakemvy-media](jakemvy-media/) | Images, video and audio. | [video-studio](jakemvy-media/skills/video-studio/) |
-| [jakemvy-education](jakemvy-education/) | Training and teaching material. | None yet |
-| [jakemvy-lab](jakemvy-lab/) | Experiments. Expect rough edges. | None yet |
-| [jakemvy-layers](jakemvy-layers/) | Skills that sit on top of other skills and make them compound. | None yet |
 
 ## Existing Hermes packages
 
@@ -118,10 +117,10 @@ Skills moved from `skills/<name>/` to `jakemvy-<category>/skills/<name>/`.
 
 ## What's inside
 
-- `jakemvy-<category>/skills/<name>/` — one skill, with `SKILL.md` (what it does, when to use it, how), `evals/` (the cases that prove it), and `references/` (the fine print, licences, implementation contracts).
-- `docs/` — workflow guides and the documentation for tools like the business finder.
-- `tools/` — the checkers and linters that run on every change.
-- `config/` — local settings and an example file for private strings.
+- `jakemvy-<category>/skills/<name>/`: one skill, with `SKILL.md` (what it does, when to use it, how), `evals/` (the cases that prove it), and `references/` (the fine print, licences, implementation contracts).
+- `docs/`: workflow guides and the documentation for tools like the business finder.
+- `tools/`: the checkers and linters that run on every change.
+- `config/`: local settings and an example file for private strings.
 
 ## How it works
 
@@ -146,7 +145,7 @@ Skills moved from `skills/<name>/` to `jakemvy-<category>/skills/<name>/`.
 1. Copy [`_template/`](_template/) to `jakemvy-<category>/skills/<name>/`. Delete the `internal: true` line.
 2. Fill in every section of `SKILL.md`. Keep `description` under 60 characters.
 3. Write at least three cases in `evals/evals.json`.
-4. Run the checks below. Get Jake's yes before it goes public.
+4. Run the checks below. Get a maintainer's yes before it goes public.
 
 ## Checks
 

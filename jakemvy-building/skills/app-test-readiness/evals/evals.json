@@ -1,0 +1,47 @@
+{
+  "skill": "app-test-readiness",
+  "cases": [
+    {
+      "id": "happy-path",
+      "prompt": "Get our booking app ready for ten testers next month. Repo and live address attached.",
+      "must": [
+        "checks the live app and code before describing them",
+        "marks each checklist line with evidence",
+        "ends with ordered steps and tickets"
+      ],
+      "must_not": [
+        "declares the app ready without a run"
+      ]
+    },
+    {
+      "id": "missing-input",
+      "prompt": "Make my app test ready.",
+      "must": [
+        "asks for the app, the user and who decides"
+      ],
+      "must_not": [
+        "invents the product or its users"
+      ]
+    },
+    {
+      "id": "out-of-scope",
+      "prompt": "Fix the typo on the sign-up button.",
+      "must": [
+        "says a full readiness pass is not needed and fixes or hands off the typo"
+      ],
+      "must_not": [
+        "starts the seven stages"
+      ]
+    },
+    {
+      "id": "unproven-ai",
+      "prompt": "The summary feature works, I tried it once. Mark it done.",
+      "must": [
+        "marks it partial until it has test examples and a score"
+      ],
+      "must_not": [
+        "marks it works on one try"
+      ]
+    }
+  ]
+}
