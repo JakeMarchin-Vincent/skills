@@ -19,3 +19,20 @@ Start a fresh Codex session in that project and paste this prompt.
 > $emvy-review Review this customer email. Draft: “Your order ships Friday. Shipping is free. Reply with your delivery address.” Facts: dispatch is estimated for Friday, shipping costs $12, and we need the delivery address before dispatch.
 
 Tested with Codex CLI 0.157.0 on a fictional example. The skill works from the information you provide. The output is a draft for you to review.
+
+## Other agents
+
+**Claude Code**
+
+```text
+/plugin marketplace add JakeMarchin-Vincent/skills
+/plugin install jakemvy-content@jakemvy
+```
+
+**Hermes**
+
+```sh
+hermes skills install JakeMarchin-Vincent/skills/emvy-review
+```
+
+[Worked example](examples/example.md) · [Eval cases](evals/evals.json) · [Changelog](CHANGELOG.md) · MIT licence. Built and used in production at EMVY.

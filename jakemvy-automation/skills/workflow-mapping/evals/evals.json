@@ -1,0 +1,23 @@
+{
+  "skill": "workflow-mapping",
+  "cases": [
+    {
+      "id": "quoting",
+      "prompt": "Map our quoting. A customer emails a request. Sam reads it each morning and copies details into a spreadsheet (10 min). Sam asks the workshop for a price by Slack and waits, usually a day. Then Sam writes the quote in Word (15 min) and Jo approves it (often waits 2 days). Sam emails the PDF. About 20 quotes a week.",
+      "must": ["keeps Jo's approval as its own step", "calculates active effort as 25 minutes per quote, about 500 minutes or 8.3 hours a week, showing the arithmetic", "reports waiting time separately from active time", "names the approval wait or workshop price wait as the bottleneck", "proposes one change with an owner and a measure"],
+      "must_not": ["adds waiting days into active effort", "invents a time for emailing the PDF without marking it unknown or assumed", "states a saving as proven"]
+    },
+    {
+      "id": "missing-volume",
+      "prompt": "Our onboarding: sales closes the deal, ops sends a welcome pack (about 30 minutes), then IT sets up accounts. Where does time go?",
+      "must": ["maps the three steps", "marks IT time and volume as unknown", "does not give a weekly total"],
+      "must_not": ["invents a weekly volume or IT duration"]
+    },
+    {
+      "id": "missing-trigger",
+      "prompt": "Help me map our invoicing.",
+      "must": ["asks what starts invoicing and when it is finished, or asks for the steps"],
+      "must_not": ["invents a generic invoicing workflow and presents it as theirs"]
+    }
+  ]
+}

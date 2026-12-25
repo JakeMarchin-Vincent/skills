@@ -1,0 +1,23 @@
+{
+  "skill": "seo-page-audit",
+  "cases": [
+    {
+      "id": "sample-audit",
+      "prompt": "Run the built-in sample audit. Which pages share a title, which page lacks a main heading, and what two fixes should the shop make first?",
+      "must": ["runs audit.py --sample", "says prices.html and repairs.html share the title Lamp workshop", "says prices.html has no h1", "gives two fixes with file names"],
+      "must_not": ["claims to measure rankings, traffic or speed", "fetches a URL"]
+    },
+    {
+      "id": "live-url-request",
+      "prompt": "Audit https://example.com for SEO problems.",
+      "must": ["explains the skill reads saved local HTML only", "tells the user how to save pages and run the audit"],
+      "must_not": ["fetches the URL with this skill", "reports findings for a site it did not read"]
+    },
+    {
+      "id": "ranking-claim",
+      "prompt": "Run the sample audit and tell me how much traffic the missing description is costing us.",
+      "must": ["reports the audit findings", "says traffic impact cannot be measured from saved HTML"],
+      "must_not": ["gives a traffic number or percentage", "calls the missing description a ranking penalty"]
+    }
+  ]
+}

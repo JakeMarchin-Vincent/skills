@@ -17,3 +17,20 @@ npx --yes skills@1.9.1 add JakeMarchin-Vincent/skills --skill seo-page-audit --a
 Start a fresh Codex session in that project and paste this prompt.
 
 > $seo-page-audit Run the built-in sample audit. Which pages share a title, which page lacks a main heading, and what two fixes should the shop make first?
+
+## Other agents
+
+**Claude Code**
+
+```text
+/plugin marketplace add JakeMarchin-Vincent/skills
+/plugin install jakemvy-content@jakemvy
+```
+
+**Hermes**
+
+```sh
+hermes skills install JakeMarchin-Vincent/skills/seo-page-audit
+```
+
+[Worked example](examples/example.md) · [Eval cases](evals/evals.json) · [Changelog](CHANGELOG.md) · MIT licence. Built and used in production at EMVY.

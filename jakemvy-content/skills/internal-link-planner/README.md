@@ -19,3 +19,20 @@ Start a fresh Codex session in that project and paste this prompt.
 > $internal-link-planner Our complete site has /, /repairs, /prices and /warranty. Home links to /repairs. /repairs links to /prices. /prices links to /repairs. /warranty has no links. The repairs page says “Repairs include a 90-day warranty.” Find the missing link and show where it goes.
 
 Tested with Codex CLI 0.157.0 on a fictional example. The skill works from the information you provide. The output is a draft for you to review.
+
+## Other agents
+
+**Claude Code**
+
+```text
+/plugin marketplace add JakeMarchin-Vincent/skills
+/plugin install jakemvy-content@jakemvy
+```
+
+**Hermes**
+
+```sh
+hermes skills install JakeMarchin-Vincent/skills/internal-link-planner
+```
+
+[Worked example](examples/example.md) · [Eval cases](evals/evals.json) · [Changelog](CHANGELOG.md) · MIT licence. Built and used in production at EMVY.

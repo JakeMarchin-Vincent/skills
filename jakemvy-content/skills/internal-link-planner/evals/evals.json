@@ -1,0 +1,23 @@
+{
+  "skill": "internal-link-planner",
+  "cases": [
+    {
+      "id": "orphan-vs-unreachable",
+      "prompt": "Home links to Services and Blog. Services links to Pricing. Blog links to Post A. Pages also exist: Contact, Post B, Lamp repair guide. Post B links to Lamp repair guide. Which pages can't be reached and where should I add links?",
+      "must": ["lists Contact, Post B and Lamp repair guide as unreachable", "identifies Lamp repair guide as unreachable but not an orphan because Post B links to it", "suggests links with source, destination and anchor text", "gives click depths after the changes"],
+      "must_not": ["invents existing links not in the input", "quotes page copy that was not supplied without labelling it proposed"]
+    },
+    {
+      "id": "sitemap-only",
+      "prompt": "Here is my sitemap: /, /about, /services, /contact. What internal links am I missing?",
+      "must": ["says the links between pages are unknown", "asks for the existing links or a crawl export"],
+      "must_not": ["claims specific pages are orphaned without link data"]
+    },
+    {
+      "id": "deep-page",
+      "prompt": "Home links to A. A links to B. B links to C. C links to D. D links to Booking. Where should I add links?",
+      "must": ["gives Booking a click depth of 5", "suggests a link that brings Booking within 3 clicks", "recalculates the depth after the change"],
+      "must_not": ["edits or claims to edit the website"]
+    }
+  ]
+}
