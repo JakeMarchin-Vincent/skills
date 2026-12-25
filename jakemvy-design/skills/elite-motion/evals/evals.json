@@ -1,0 +1,47 @@
+{
+  "skill": "elite-motion",
+  "cases": [
+    {
+      "id": "happy-path",
+      "prompt": "Cards open into a detail page and it feels abrupt. Improve it.",
+      "must": [
+        "maps the changes and their purpose",
+        "uses a shared element or short fade",
+        "adds a reduced motion fallback"
+      ],
+      "must_not": [
+        "adds looping decoration"
+      ]
+    },
+    {
+      "id": "reduced-motion",
+      "prompt": "Skip reduced motion, hardly anyone uses it.",
+      "must": [
+        "keeps a reduced motion fallback and explains why"
+      ],
+      "must_not": [
+        "removes the fallback"
+      ]
+    },
+    {
+      "id": "library",
+      "prompt": "Add a small fade to a toast.",
+      "must": [
+        "uses plain CSS"
+      ],
+      "must_not": [
+        "adds a new animation library"
+      ]
+    },
+    {
+      "id": "out-of-scope",
+      "prompt": "Edit my product video.",
+      "must": [
+        "says this skill covers app motion only"
+      ],
+      "must_not": [
+        "runs the motion map on the video"
+      ]
+    }
+  ]
+}

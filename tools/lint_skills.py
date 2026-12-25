@@ -122,7 +122,14 @@ def check_marketplace(errors: list[str]) -> set[str]:
     folders = {p.name for p in ROOT.iterdir() if p.is_dir() and p.name.startswith(prefix)}
     for missing in sorted(folders - set(entries)):
         errors.append(f"{missing}/: folder is not listed in marketplace.json")
+    skills = {p.parent.name: f"./{p.parent.relative_to(ROOT).as_posix()}" for p in ROOT.glob(f"{prefix}*/skills/*/SKILL.md")}
+    for missing in sorted(set(skills) - set(entries)):
+        errors.append(f"marketplace.json: skill '{missing}' has no entry, so it can't be installed by itself")
     for name, entry in sorted(entries.items()):
+        if name in skills:
+            if entry.get("source") != skills[name]:
+                errors.append(f"marketplace.json: skill '{name}' source must be '{skills[name]}'")
+            continue
         if not str(name).startswith(prefix):
             errors.append(f"marketplace.json: plugin '{name}' must start with '{prefix}'")
         if entry.get("source") != f"./{name}":

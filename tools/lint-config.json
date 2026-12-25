@@ -3,7 +3,7 @@
   "author": "Jake Marchin-Vincent",
   "org": "EMVY",
   "max_name": 64,
-  "max_description": 60,
+  "max_description": 1024,
   "required_sections": [
     "When",
     "Prereq",

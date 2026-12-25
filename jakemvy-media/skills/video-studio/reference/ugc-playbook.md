@@ -1,17 +1,17 @@
 # UGC playbook (our own creator-style content)
 
-UGC here means **real people on camera**: Jake, the team, and customers who agreed. It beats polished ads on trust because it looks like a person, not a brand. The studio does the editing; humans do the filming.
+UGC here means **real people on camera**: the founder, the team, and customers who agreed. It beats polished ads on trust because it looks like a person, not a brand. The studio does the editing; humans do the filming.
 
 ## What to film (formats that work)
 | Format | Who | Length | Hook example |
 |---|---|---|---|
-| Founder tip | Jake | 20–45 s | "One AI job every office should start with." |
-| Behind the build | Jake / team | 30–60 s | "Here's what we built for a painter this week." |
-| Reaction / teardown | Jake | 30–60 s | "This AI ad is lying to you. Here's how." |
+| Founder tip | Founder | 20–45 s | "One AI job every office should start with." |
+| Behind the build | Founder or team | 30–60 s | "Here's what we built for a painter this week." |
+| Reaction / teardown | Founder | 30–60 s | "This AI ad is lying to you. Here's how." |
 | Customer story | customer, with consent | 30–60 s | "We used to quote at night. Now it's two minutes." |
 | Day-in-the-life | team | 30–45 s | "What an AI consultant actually does all day." |
-| Myth vs fact | Jake | 15–30 s | "No, AI won't replace your admin. Here's what it does." |
-| Screen + face | Jake over a screen take | 30–90 s | "Watch me set this up in under a minute." |
+| Myth vs fact | Founder | 15–30 s | "No, AI won't replace your admin. Here's what it does." |
+| Screen + face | Founder over a screen take | 30–90 s | "Watch me set this up in under a minute." |
 
 ## Filming guide (send this to whoever films)
 - **Phone, vertical, back camera** if someone else films; front camera if alone. 1080p 30 fps is plenty.
@@ -52,7 +52,7 @@ Then set in `props`:
 - Results they mention must be true for them; add "results vary" on screen for numbers.
 
 ## AI avatars / AI presenters
-Allowed only as obviously AI presenters, labelled as AI, never as a real customer or as Jake without his recorded yes. Default: don't. Real faces win on trust.
+Allowed only as obviously AI presenters, labelled as AI, never as a real customer or as the founder without their recorded yes. Default: don't. Real faces win on trust.
 
 ## Repurpose long recordings
 Podcast, webinar, Zoom call (with everyone's consent):

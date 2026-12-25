@@ -71,4 +71,4 @@ split?: [hook, problem, proof, cta] shares of time; durationInSeconds 6 | 15 | 3
 ```
 
 ## Live preview
-`npm run studio` opens Remotion Studio to scrub templates with default props (Mac or VPS with port forward).
+`npm run studio` opens Remotion Studio to scrub templates with default props (on a server, forward the port).

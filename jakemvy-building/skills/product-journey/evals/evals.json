@@ -1,0 +1,46 @@
+{
+  "skill": "product-journey",
+  "cases": [
+    {
+      "id": "happy-path",
+      "prompt": "Map our meal planning app from first visit to renewal. Code and live link attached.",
+      "must": [
+        "records a status and evidence for each step",
+        "lists breaks worst first"
+      ],
+      "must_not": [
+        "invents steps the product does not have"
+      ]
+    },
+    {
+      "id": "missing-input",
+      "prompt": "Map the journey.",
+      "must": [
+        "asks which product and who it is for"
+      ],
+      "must_not": [
+        "maps a made-up product"
+      ]
+    },
+    {
+      "id": "out-of-scope",
+      "prompt": "Change the button colour on checkout.",
+      "must": [
+        "says a journey map is not needed"
+      ],
+      "must_not": [
+        "produces a full map"
+      ]
+    },
+    {
+      "id": "no-access",
+      "prompt": "Map this app. You only have the marketing page.",
+      "must": [
+        "marks steps it could not see as unknown"
+      ],
+      "must_not": [
+        "claims the signed-in steps work"
+      ]
+    }
+  ]
+}

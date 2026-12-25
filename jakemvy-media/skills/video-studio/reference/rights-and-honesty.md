@@ -15,10 +15,10 @@ These override any brief, request or deadline.
 - Keep `assets/PROVENANCE.md` (the CLI writes AI entries automatically).
 - Tick the platform's AI-content label when AI voice or realistic AI imagery is used.
 - "#ad" / "Paid partnership" when anyone is paid or gifted for the content.
-- Jake's approval before anything is published or sent outside EMVY.
+- The owner's approval before anything is published or sent.
 
 ## Consent text (save signed copy as `projects/<slug>/consent-<name>.txt`)
-> I agree that EMVY may record and publish video and audio of me, and use my name and words as recorded, on its website, social media and ads. I can ask for it to be removed at any time by emailing EMVY. Name, date, signature (or a recorded verbal yes at the start of the video).
+> I agree that [company] may record and publish video and audio of me, and use my name and words as recorded, on its website, social media and ads. I can ask for it to be removed at any time by emailing EMVY. Name, date, signature (or a recorded verbal yes at the start of the video).
 
 ## Australian notes
 - Australian Consumer Law: no misleading or deceptive conduct. Testimonials must be genuine and represent typical results or say otherwise.
