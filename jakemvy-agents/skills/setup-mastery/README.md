@@ -19,20 +19,14 @@ Checking changes nothing. You say yes before anything is installed or removed.
 /plugin install setup-mastery@jakemvy
 ```
 
-**Codex**
-
-```sh
-npx --yes skills@1.9.1 add JakeMarchin-Vincent/skills --skill setup-mastery --agent codex --copy --yes
-```
-
-Codex can read the method. The checker and guard are for Claude Code.
-
 ## What's inside
 
 | Part | Job |
 |---|---|
 | [SKILL.md](SKILL.md) | The eight steps |
 | [audit.py](scripts/audit.py) | Checks one computer, or compares two |
+| [Starter rules](assets/rules/shared.md) | One rules file for every computer. Fill in the blanks |
+| [install_rules.py](scripts/install_rules.py) | Backs up your old rules and switches to the shared ones |
 | [guard.py](scripts/guard.py) | Asks before a merge, release, force-push or mass delete |
 | [Mastery](references/mastery.md) | Six steps, each passed by doing a real job |
 

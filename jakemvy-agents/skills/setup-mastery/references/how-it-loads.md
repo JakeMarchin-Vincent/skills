@@ -28,7 +28,7 @@ Always run   hooks and permission rules, whatever the model decides
 - Skill names and descriptions share about 1% of the context. When they overflow, the least-used skills lose their descriptions first.
 - After a long chat is summarised, each used skill keeps its first 5,000 tokens. Put the rules that matter near the top.
 
-## Sharing one project file with Codex
+## If a project also has an AGENTS.md
 
 Claude reads `AGENTS.md` by itself only when there is no `CLAUDE.md`. If both exist, make the first line of `CLAUDE.md` `@AGENTS.md` and keep only Claude-specific lines under it.
 

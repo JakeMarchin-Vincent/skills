@@ -1,5 +1,12 @@
 # Changes
 
+## 0.2.0 (25 December 2026)
+
+- **Starter rules:** one shared file, plus one each for a laptop and a server, with blanks to fill in.
+- **Installer:** shows the change first, backs up the old file and refuses to run while blanks are left.
+- **Where it comes from:** the layout we use on our own two computers. Our version was compared with our old rules on 14 everyday situations, two fresh Claude Sonnet chats each. The new rules were followed each time, and the old ones left gaps. The starter text itself is a shorter edition of those rules.
+- **Tried once from scratch:** a fresh chat filled it in for a made-up owner, switched the rules over and kept their one old rule.
+
 ## 0.1.0 (25 December 2026)
 
 First version. Tested in Claude Code on macOS and Linux.

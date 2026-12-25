@@ -20,7 +20,7 @@
 
 1. Install Claude Code and sign in.
 2. Clone the master repo.
-3. Point `~/.claude/CLAUDE.md` at the shared rules and link the core skills.
+3. Run `scripts/install_rules.py` to point `~/.claude/CLAUDE.md` at the shared rules, and link the core skills.
 4. Install the guard and rehearse it.
 5. Run `--compare` against the main computer.
 6. Give a fresh chat one real job.
