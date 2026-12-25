@@ -10,7 +10,7 @@ Maps an app from first touch to paid and returning, with the status of every ste
 
 ```text
 /plugin marketplace add JakeMarchin-Vincent/skills
-/plugin install jakemvy-building@jakemvy
+/plugin install product-journey@jakemvy
 ```
 
 **Codex**
@@ -27,7 +27,7 @@ cp -R skills/jakemvy-building/skills/product-journey ~/.agents/skills/
 hermes skills install JakeMarchin-Vincent/skills/product-journey
 ```
 
-Start a fresh session after installing. These install steps are not yet tested for this skill.
+Start a fresh session after installing. The Claude Code steps were tested on 25 December 2026. The Codex and Hermes steps were not.
 
 ## Use
 
@@ -35,7 +35,7 @@ Paste the prompt from the `Run` section of [SKILL.md](SKILL.md).
 
 ## Evals
 
-[evals/evals.json](evals/evals.json) holds the cases. No scored model run is published yet.
+[evals/evals.json](evals/evals.json) holds the cases. The [change log](CHANGELOG.md) says what was tested and what it showed.
 
 ## License
 

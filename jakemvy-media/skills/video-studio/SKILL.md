@@ -1,6 +1,6 @@
 ---
 name: video-studio
-description: Use when making a video with the EMVY Video Studio.
+description: "Make a finished video with the EMVY Video Studio (`vs`): product demos, screen walkthroughs, short social video, talking-head edits, explainers, captions and voiceover. Use when someone says make a video, reel, demo video, add captions, or cut this into clips. Needs the `vs` tool installed."
 version: 0.1.0
 license: MIT
 metadata:
@@ -56,7 +56,7 @@ Before planning a new film, read [Claude cinematic core](references/claude-cinem
 5. **Draft.** `vs render <slug> --draft`.
 6. **QA.** `vs qa <slug>`. Then **open every contact sheet and cuts sheet with the Read tool and look.** Fix and re-render until clean. Read `reference/qa-checklist.md`.
 7. **Pack.** Review first: `vs pack <slug> --draft` (half size, no paid calls, copy brief for you to write). After the owner's yes: `vs pack <slug>` (full size, all formats).
-8. **Approval.** Show the owner the file and the pack. Nothing posts without his yes.
+8. **Approval.** Show the owner the file and the pack. Nothing posts without their yes.
 9. **Learn.** `vs metrics <slug> ...` at 48 h and 7 days. Winning hooks go in `reference/hooks-that-worked.md`.
 
 ## Reference (load only what the job needs)

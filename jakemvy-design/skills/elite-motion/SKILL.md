@@ -1,6 +1,6 @@
 ---
 name: elite-motion
-description: Use when adding or reviewing motion in an app.
+description: "Plan, build or review motion in an app so each movement explains a change, stays smooth and works with reduced motion. Use when someone says add animation, transitions, it feels static, it feels janky, or review the motion. Not for editing video."
 version: 0.1.0
 license: MIT
 metadata:
@@ -40,6 +40,7 @@ For a review, score 0 to 5 and list changes with no motion, motion with no purpo
 
 ## Pitfalls
 
+- Dropping reduced motion because someone says few people need it. Movement can make people sick. Keep the fallback, say why in one line and carry on.
 - Animating everything at once.
 - Looping decoration on a working screen.
 - Delaying the next action to finish an animation.

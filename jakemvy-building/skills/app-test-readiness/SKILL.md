@@ -1,6 +1,6 @@
 ---
 name: app-test-readiness
-description: Use when getting an app ready for real testers.
+description: "Take a live but messy app to a plan for testing with real users: what works, what's missing, the order to fix it and tickets to build from. Use when someone says get this ready for testers, is this ready for users, beta launch, or what's left to finish. Not for one bug or one screen."
 version: 0.1.0
 license: MIT
 metadata:

@@ -1,6 +1,6 @@
 ---
 name: account-deep-dive
-description: Use when researching one company in depth.
+description: "Research one company from evidence, with every claim labelled, then map where you could help it. Use when someone says research this company, deep dive, prepare for a meeting with a prospect, or study a competitor. Not for building a list of companies or profiling a person."
 version: 0.1.0
 license: MIT
 metadata:

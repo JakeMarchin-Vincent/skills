@@ -10,7 +10,7 @@ Takes a brief to a checked video using the `vs` command line tool.
 
 ```text
 /plugin marketplace add JakeMarchin-Vincent/skills
-/plugin install jakemvy-media@jakemvy
+/plugin install video-studio@jakemvy
 ```
 
 **Codex**
@@ -27,7 +27,7 @@ cp -R skills/jakemvy-media/skills/video-studio ~/.agents/skills/
 hermes skills install JakeMarchin-Vincent/skills/video-studio
 ```
 
-You also need [emvy-video-studio](https://github.com/JakeMarchin-Vincent/emvy-video-studio). These install steps are not yet tested for this skill.
+You also need [emvy-video-studio](https://github.com/JakeMarchin-Vincent/emvy-video-studio). The public tool is missing its package file, so it does not install by itself yet. Until that is fixed, use this skill for its method and checklists.
 
 ## Use
 

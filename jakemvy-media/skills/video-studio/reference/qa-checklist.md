@@ -32,5 +32,5 @@ Then say clearly in your report: "levels checked numerically, not listened to". 
 - [ ] AI voice / AI imagery noted for the platform's AI label
 - [ ] Consent saved for every real person on screen
 
-## Report to Jake
+## Report to the owner
 Send: the file path (or link), the contact sheet, what you checked, what you could not check, and the copy drafts. Ask for a yes before anything is posted.

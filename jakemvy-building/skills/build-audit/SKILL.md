@@ -1,6 +1,6 @@
 ---
 name: build-audit
-description: Use when auditing how good a live web app is.
+description: "Audit a web app without changing it: a 12 area scorecard with evidence and a ranked list of gaps. Use when someone says audit this app, how good is it, what are the biggest problems, or before planning a rebuild. Not a penetration test."
 version: 0.1.0
 license: MIT
 metadata:
@@ -37,8 +37,9 @@ A prompt you can paste:
 3. **Capture.** Screenshot each screen at 390 and 1440 wide, plus loading, empty and error states. A screen behind a sign-in you cannot use is recorded as blocked.
 4. **Measure.** Run a mobile speed test. Check contrast, keyboard use and reduced motion. In your own repo, check sign-in on private routes, server permission checks, secrets and dependency audit.
 5. **Score.** Score all areas from [the scorecard](references/scorecard.md) from 0 to 5, each with evidence.
-6. **Gap list.** One line per gap: gap, evidence, priority, fix. P0 is broken, unsafe or losing data. P1 is friction or a missing state. P2 is polish. Walk the main journey once more for what you missed.
-7. **Write it up.** Summary, scorecard, top five gaps, full list, unknowns and screenshots.
+6. **Confirm.** Reproduce the biggest gaps on a local or test copy with made-up data, and say which ones you confirmed and which you only read in the code. On a live app, send nothing that writes data or could break it.
+7. **Gap list.** One line per gap: gap, evidence, priority, fix. P0 is broken, unsafe or losing data. P1 is friction or a missing state. P2 is polish. Walk the main journey once more for what you missed.
+8. **Write it up.** Summary, scorecard, top five gaps, full list, unknowns and screenshots.
 
 ## Pitfalls
 

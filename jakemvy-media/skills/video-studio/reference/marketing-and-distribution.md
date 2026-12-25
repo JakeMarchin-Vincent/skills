@@ -9,7 +9,7 @@ A great video nobody sees is a cost. This is the part after the render.
 4. **Proof pieces** (when real): ProductDemo of the actual tool, customer story with consent.
 5. **Ads** (only after organic shows a winner): turn the best organic hook into `Ad` with 3 hook variants.
 
-## Content pillars for EMVY (pick 3–4, rotate)
+## Content pillars (pick 3–4, rotate)
 - **Jobs AI does today** (specific, boring, valuable): quotes, inbox, call notes, reports.
 - **Behind the build:** what we set up this week, with real screens.
 - **Myths and mistakes:** what not to do with AI in a small business.
@@ -40,7 +40,7 @@ A great video nobody sees is a cost. This is the part after the render.
 - Consistency beats volume: a sustainable cadence (e.g. 3 shorts + 1 long per week) for 8+ weeks before judging.
 - Post when the audience is on (check each platform's analytics after 2 weeks; start with weekday 7–9 am and 7–9 pm AWST for local trades).
 - Reply to every comment in the first hour.
-- Agents prepare; **a human (Jake) approves and posts** until a posting workflow is explicitly approved.
+- Agents prepare; **a person approves and posts** until a posting workflow is explicitly approved.
 
 ## Metrics and the learning loop
 Log at 48 h and 7 days:
@@ -57,7 +57,7 @@ vs metrics <slug> --platform tiktok --views 1840 --hold3s 58 --avg-view-pct 37 -
 - Every month: list top 3 and bottom 3 by hold and avg view %. Copy what worked into `hooks-that-worked.md`. Kill formats that lose 3 times.
 - Test one variable at a time (hook, length, format, thumbnail).
 
-## Paid (only with Jake's yes and a budget)
+## Paid (only with the owner's yes and a budget)
 - Start from proven organic winners, not new ideas.
 - 3 hooks × 1 body × 1 CTA. Let it run until results are clear before calling a winner.
 - Never invent results, testimonials or urgency. Platform ad policies and Australian Consumer Law apply.

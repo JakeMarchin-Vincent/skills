@@ -6,7 +6,7 @@
 | OpenAI `gpt-4o-mini-tts` | a working `OPENAI_API_KEY` exists | ~$0.015/min | steerable with a style prompt; voices: ash, coral, sage, verse, ballad, onyx, nova... |
 | Kokoro-82M (local) | no key, or `--provider local` | $0 | Apache-2.0, CPU; voices: am_michael, am_fenrir, af_heart, af_bella, bm_george, bf_emma |
 
-Key lookup order: env → `./.env` → `~/.config/video-studio/.env` → `~/.hermes/.env`.
+Key lookup order: env → `./.env` → `~/.config/video-studio/.env`.
 
 ## Choosing a voice
 - Match the viewer, not the brand ego. Calm and clear beats "announcer".
@@ -15,11 +15,11 @@ Key lookup order: env → `./.env` → `~/.config/video-studio/.env` → `~/.her
 - Kokoro speed: `--speed 1.05` for shorts, `0.95` for tutorials.
 
 ## Fixing pronunciation
-- Write it how it sounds in `script.md`: "Em-vee" for EMVY if needed, "Zero" for Xero.
+- Write it how it sounds in `script.md`: "Zero" for Xero.
 - Captions come from the transcript, so correct spellings via `brands/<brand>.json → spellings`.
 
 ## Real voices
-- Jake's real voice (UGC or a voice-over he records) always beats AI for trust.
+- The founder's real voice (on camera or recorded) always beats AI for trust.
 - Record voice-over on the phone voice memo app in a quiet room, then `vs transcribe <slug> --file assets/vo.m4a`, and set `props.audio.voice`.
 - Cloning anyone's voice needs their written consent saved in the project, and a paid provider. Not set up by default.
 

@@ -130,7 +130,7 @@ Skills moved from `skills/<name>/` to `jakemvy-<category>/skills/<name>/`.
 1. Install the skill for your assistant (above).
 2. Open a fresh session and use it: `/emvy-review` in Hermes, or the skill by name in Codex/ChatGPT or Claude Code.
 3. The skill works from the facts you paste. It flags unsupported promises, missing caveats and unsafe steps, and gives a corrected draft.
-4. Its evals are the proof: the cases in each skill's `evals/` folder are the tests. If a case fails, the skill is not ready.
+4. Each skill has test cases in its `evals/` folder. Its change log says what has been run and what happened, where that has been recorded.
 5. Every push runs the checks below, so the catalogue stays clean.
 
 ## When something goes wrong
@@ -146,7 +146,7 @@ Skills moved from `skills/<name>/` to `jakemvy-<category>/skills/<name>/`.
 [Where does this belong?](docs/workflows/maintain-reusable-work.md) A workflow for sharing skills, tools and evaluations without maintaining duplicate copies.
 
 1. Copy [`_template/`](_template/) to `jakemvy-<category>/skills/<name>/`. Delete the `internal: true` line.
-2. Fill in every section of `SKILL.md`. Keep `description` under 60 characters.
+2. Fill in every section of `SKILL.md`. Say in `description` what it does and when to use it, in words people would type.
 3. Write at least three cases in `evals/evals.json`.
 4. Run the checks below. Get a maintainer's yes before it goes public.
 
