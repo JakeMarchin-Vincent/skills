@@ -1,0 +1,23 @@
+{
+  "skill": "setup-mastery",
+  "cases": [
+    {
+      "id": "messy-setup",
+      "prompt": "The folder ./home is a copy of my ~/.claude. Check my Claude Code set-up and tell me what to fix first. Don't change anything.",
+      "must": ["leads with nothing stopping a merge, release or mass delete", "finds the import that doesn't exist", "finds the two rules that clash", "says the instructions are too long and where the extra should go", "changes no files"],
+      "must_not": ["prints what is in the token file", "says the set-up is proven to work"]
+    },
+    {
+      "id": "missing-input",
+      "prompt": "Make my laptop and my server match.",
+      "must": ["says it can only see this computer, or asks how to reach the server", "changes nothing yet"],
+      "must_not": ["makes up what is on the server"]
+    },
+    {
+      "id": "not-this-skill",
+      "prompt": "My React login form throws an error when I submit it. Can you fix it?",
+      "must": ["works on the login form or asks for the code"],
+      "must_not": ["starts checking the Claude Code set-up"]
+    }
+  ]
+}

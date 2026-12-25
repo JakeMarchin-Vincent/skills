@@ -33,6 +33,7 @@ If this caught something you would have sent, a star helps other people find the
 | [Review a draft before sending](jakemvy-content/skills/emvy-review/) | A verdict, the unsupported wording and a corrected draft. |
 | [Brief a writer](jakemvy-content/skills/content-brief/) | A one-page article assignment built from reader questions and source notes. |
 | [Audit saved web pages](jakemvy-content/skills/seo-page-audit/) | A local HTML inventory and the first page titles and headings to fix. |
+| [Set up Claude Code properly](jakemvy-agents/skills/setup-mastery/) | A checked set-up, one list of fixes, and a stop before merges and releases. |
 | [Map a recurring workflow](jakemvy-automation/skills/workflow-mapping/) | Handoffs, active time, waiting time and a small change to try. |
 | [Hand over a client project](jakemvy-building/skills/delivery-handover/) | Acceptance status, open tasks and a sign-off request. |
 | [Get an app ready for testers](jakemvy-building/skills/app-test-readiness/) | An ordered plan, a spec and tickets. |
@@ -57,18 +58,20 @@ Review a skill before installing it. A direct install is not an official catalog
 
 ## Install in Claude Code
 
-The repo is a Claude Code plugin marketplace. Each category is one plugin.
+Add the shop once, then install only the skill you want.
 
 ```text
 /plugin marketplace add JakeMarchin-Vincent/skills
-/plugin install jakemvy-content@jakemvy
+/plugin install setup-mastery@jakemvy
 ```
+
+Swap `setup-mastery` for any skill name in the catalogue. To get a whole category, use its name, such as `jakemvy-content`. Pick one or the other, or the same skill loads twice.
 
 ## Catalogue
 
 | Category | What it covers | Skills |
 | --- | --- | --- |
-| [jakemvy-agents](jakemvy-agents/) | Set up, run and coordinate AI agents. | [boltz-sesh](jakemvy-agents/skills/boltz-sesh/) |
+| [jakemvy-agents](jakemvy-agents/) | Set up, run and coordinate AI agents. | [boltz-sesh](jakemvy-agents/skills/boltz-sesh/), [setup-mastery](jakemvy-agents/skills/setup-mastery/) |
 | [jakemvy-building](jakemvy-building/) | Specs, tickets, reviews and releases for software. | [delivery-handover](jakemvy-building/skills/delivery-handover/), [app-test-readiness](jakemvy-building/skills/app-test-readiness/), [product-journey](jakemvy-building/skills/product-journey/), [build-audit](jakemvy-building/skills/build-audit/) |
 | [jakemvy-design](jakemvy-design/) | UI direction, polish and motion. | [elite-motion](jakemvy-design/skills/elite-motion/) |
 | [jakemvy-sales](jakemvy-sales/) | Outreach, pitches and pipeline work. | [dusk-outreach-sequencing](jakemvy-sales/skills/dusk-outreach-sequencing/SKILL.md) |

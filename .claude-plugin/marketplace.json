@@ -126,6 +126,244 @@
       "category": "media",
       "license": "MIT",
       "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-media"
+    },
+    {
+      "name": "boltz-sesh",
+      "source": "./jakemvy-agents/skills/boltz-sesh",
+      "description": "Use when running a rapid one-decision-at-a-time session.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "agents",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-agents/skills/boltz-sesh",
+      "strict": false
+    },
+    {
+      "name": "setup-mastery",
+      "source": "./jakemvy-agents/skills/setup-mastery",
+      "description": "Set up, check or repair Claude Code so it works the way its owner works: instructions, projects, skills, safety, memory, helpers and several computers.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "agents",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-agents/skills/setup-mastery",
+      "strict": false
+    },
+    {
+      "name": "workflow-mapping",
+      "source": "./jakemvy-automation/skills/workflow-mapping",
+      "description": "Turn a description of recurring work into a handoff map and one measurable improvement.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "automation",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-automation/skills/workflow-mapping",
+      "strict": false
+    },
+    {
+      "name": "app-test-readiness",
+      "source": "./jakemvy-building/skills/app-test-readiness",
+      "description": "Use when getting an app ready for real testers.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "building",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-building/skills/app-test-readiness",
+      "strict": false
+    },
+    {
+      "name": "build-audit",
+      "source": "./jakemvy-building/skills/build-audit",
+      "description": "Use when auditing how good a live web app is.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "building",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-building/skills/build-audit",
+      "strict": false
+    },
+    {
+      "name": "delivery-handover",
+      "source": "./jakemvy-building/skills/delivery-handover",
+      "description": "Turn delivery notes into a short handover with acceptance evidence, open work and a sign-off request.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "building",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-building/skills/delivery-handover",
+      "strict": false
+    },
+    {
+      "name": "product-journey",
+      "source": "./jakemvy-building/skills/product-journey",
+      "description": "Use when mapping an app from first touch to paid.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "building",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-building/skills/product-journey",
+      "strict": false
+    },
+    {
+      "name": "content-brief",
+      "source": "./jakemvy-content/skills/content-brief",
+      "description": "Turn a reader question and source notes into a one-page assignment a writer can draft from.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "content",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-content/skills/content-brief",
+      "strict": false
+    },
+    {
+      "name": "emvy-review",
+      "source": "./jakemvy-content/skills/emvy-review",
+      "description": "Check a draft against the facts you supply and get a corrected version you can use.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "content",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-content/skills/emvy-review",
+      "strict": false
+    },
+    {
+      "name": "geo-citation-check",
+      "source": "./jakemvy-content/skills/geo-citation-check",
+      "description": "Summarise which assistants mentioned your business, which sources they cited and where an observation is missing.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "content",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-content/skills/geo-citation-check",
+      "strict": false
+    },
+    {
+      "name": "internal-link-planner",
+      "source": "./jakemvy-content/skills/internal-link-planner",
+      "description": "Find pages a visitor cannot reach from the homepage and suggest links that fit the surrounding copy.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "content",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-content/skills/internal-link-planner",
+      "strict": false
+    },
+    {
+      "name": "seo-page-audit",
+      "source": "./jakemvy-content/skills/seo-page-audit",
+      "description": "Read a folder of saved HTML pages and prioritise visible page-title, heading and description issues.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "content",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-content/skills/seo-page-audit",
+      "strict": false
+    },
+    {
+      "name": "elite-motion",
+      "source": "./jakemvy-design/skills/elite-motion",
+      "description": "Use when adding or reviewing motion in an app.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "design",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-design/skills/elite-motion",
+      "strict": false
+    },
+    {
+      "name": "aus-business-finder-mv",
+      "source": "./jakemvy-leads/skills/aus-business-finder-mv",
+      "description": "Use for Australian business lookups by type, place or name.",
+      "version": "0.4.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "leads",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-leads/skills/aus-business-finder-mv",
+      "strict": false
+    },
+    {
+      "name": "video-studio",
+      "source": "./jakemvy-media/skills/video-studio",
+      "description": "Use when making a video with the EMVY Video Studio.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "media",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-media/skills/video-studio",
+      "strict": false
+    },
+    {
+      "name": "account-deep-dive",
+      "source": "./jakemvy-research/skills/account-deep-dive",
+      "description": "Use when researching one company in depth.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "research",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-research/skills/account-deep-dive",
+      "strict": false
+    },
+    {
+      "name": "dusk-outreach-sequencing",
+      "source": "./jakemvy-sales/skills/dusk-outreach-sequencing",
+      "description": "Use when drafting or reviewing outbound email sequences.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Jake Marchin-Vincent",
+        "url": "https://github.com/JakeMarchin-Vincent"
+      },
+      "category": "sales",
+      "license": "MIT",
+      "homepage": "https://github.com/JakeMarchin-Vincent/skills/tree/master/jakemvy-sales/skills/dusk-outreach-sequencing",
+      "strict": false
     }
   ]
 }
